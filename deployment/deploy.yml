@@ -1,18 +1,18 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: Hotstar-app
+  name: hotstar-app
   labels:
-    app: Hotstar-app
+    app: hotstar-app
 spec:
   replicas: 4
   selector:
     matchLabels:
-      app: Hoster-app
+      app: hotstar-app
   template:
     metadata:
       labels:
-        app: Hoster-app
+        app: hotster-app
     spec:
       terminationGracePeriodSeconds: 30
       containers:
