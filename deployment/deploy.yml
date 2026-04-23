@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: Hotstar-app
+  labels:
+    app: Hotstar-app
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: Hoster-app
+  template:
+    metadata:
+      labels:
+        app: Hoster-app
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+      - name: swiggy-app
+        image: prashanth131631/hotstar-app-image
+        
+        imagePullPolicy: "Always"
+        
+        
